@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.ChoiceBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="523.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/24.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="namenik.gui.Controller">
+   <children>
+      <HBox prefHeight="49.0" prefWidth="600.0" spacing="25.0">
+         <padding>
+            <Insets top="10.0" />
+         </padding>
+         <children>
+            <ChoiceBox fx:id="cbox" onAction="#handlecbox" prefWidth="150.0" />
+            <Label text="Search" />
+            <TextField fx:id="search" onKeyTyped="#handleSearch" prefHeight="25.0" prefWidth="351.0" />
+         </children>
+      </HBox>
+      <ListView fx:id="listView" prefHeight="175.0" prefWidth="600.0" />
+      <HBox prefHeight="23.0" prefWidth="600.0" spacing="10.0">
+         <children>
+            <Label text="Unsorted List" />
+            <Label onMouseClicked="#handleClicked" text="AL" />
+            <Label onMouseClicked="#handleClicked" text="LL" />
+         </children>
+      </HBox>
+      <HBox prefHeight="23.0" prefWidth="600.0" spacing="290.0">
+         <opaqueInsets>
+            <Insets />
+         </opaqueInsets>
+         <children>
+            <Label prefHeight="17.0" prefWidth="156.0" text="Exact Query" />
+            <TextField fx:id="ul1" editable="false" />
+         </children>
+      </HBox>
+      <HBox prefHeight="23.0" prefWidth="600.0" spacing="290.0">
+         <opaqueInsets>
+            <Insets />
+         </opaqueInsets>
+         <children>
+            <Label prefHeight="17.0" prefWidth="156.0" text="All Matches" />
+            <TextField fx:id="ul2" editable="false" />
+         </children>
+      </HBox>
+      <HBox prefHeight="23.0" prefWidth="600.0" spacing="10.0">
+         <children>
+            <Label text="Sorted List" />
+            <Label onMouseClicked="#handleClicked" text="AL" />
+            <Label onMouseClicked="#handleClicked" text="LL" />
+         </children>
+      </HBox>
+      <HBox prefHeight="23.0" prefWidth="600.0" spacing="290.0">
+         <opaqueInsets>
+            <Insets />
+         </opaqueInsets>
+         <children>
+            <Label prefHeight="17.0" prefWidth="156.0" text="Exact Query" />
+            <TextField fx:id="sl1" editable="false" />
+         </children>
+      </HBox>
+      <HBox prefHeight="23.0" prefWidth="600.0" spacing="290.0">
+         <opaqueInsets>
+            <Insets />
+         </opaqueInsets>
+         <children>
+            <Label prefHeight="17.0" prefWidth="156.0" text="All Matches" />
+            <TextField fx:id="sl2" editable="false" />
+         </children>
+      </HBox>
+      <Label text="Binary Search Tree" />
+      <HBox prefHeight="23.0" prefWidth="600.0" spacing="290.0">
+         <opaqueInsets>
+            <Insets />
+         </opaqueInsets>
+         <children>
+            <Label prefHeight="17.0" prefWidth="156.0" text="Exact Query" />
+            <TextField fx:id="bst1" editable="false" />
+         </children>
+      </HBox>
+      <HBox prefHeight="23.0" prefWidth="600.0" spacing="290.0">
+         <opaqueInsets>
+            <Insets />
+         </opaqueInsets>
+         <children>
+            <Label prefHeight="17.0" prefWidth="156.0" text="All Matches" />
+            <TextField fx:id="bst2" editable="false" />
+         </children>
+      </HBox>
+      <Label text="Trie Tree" />
+      <HBox prefHeight="23.0" prefWidth="600.0" spacing="290.0">
+         <opaqueInsets>
+            <Insets />
+         </opaqueInsets>
+         <children>
+            <Label prefHeight="17.0" prefWidth="156.0" text="Exact Query" />
+            <TextField fx:id="trieExact" editable="false" />
+         </children>
+      </HBox>
+      <HBox layoutX="10.0" layoutY="468.0" prefHeight="23.0" prefWidth="600.0" spacing="290.0">
+         <opaqueInsets>
+            <Insets />
+         </opaqueInsets>
+         <children>
+            <Label prefHeight="17.0" prefWidth="156.0" text="All Matches" />
+            <TextField fx:id="trieAll" editable="false" />
+         </children>
+      </HBox>
+   </children>
+</VBox>
